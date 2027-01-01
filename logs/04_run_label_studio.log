@@ -1,0 +1,22 @@
+[2027-01-01 06:00:42] bash runs/docker-shell.sh
+docker.io/heartexlabs/label-studio:latest
+1dc26507a96fd399f7b7f035a98878c977809dfb03b7914053538bfad5632229
+56be1322d1030199ba73e7749dad1846bfcc82139a6ef95f4d82246fb6d92b81
+[2027-01-01 06:03:11] started
+health HTTP 200 after 1.192138s
+{"status": "UP"}
+CONTAINER ID   IMAGE                             STATUS              PORTS                      NAMES
+56be1322d103   heartexlabs/label-studio:latest   Up About a minute   127.0.0.1:8080->8080/tcp   data-label-studio
+heartexlabs/label-studio:latest afcc516a2277 1.5GB 3 months ago
+╔════════════════════════════════╗                                              
+║Update available 1.23.0 → 1.23.2║                                              
+║Run [36mpip install -U label-studio[39m ║                                              
+--- last log lines:
+Quit the server with CONTROL-C.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+[2027-01-01 00:34:57,282] [django.server::log_message::213] [INFO] "GET /health HTTP/1.1" 200 16
+[2027-01-01 00:34:57,282] [django.server::log_message::213] [INFO] "GET /health HTTP/1.1" 200 16
+[2027-01-01 00:34:57,525] [django.server::log_message::213] [INFO] "GET /health HTTP/1.1" 200 16
+[2027-01-01 00:34:57,525] [django.server::log_message::213] [INFO] "GET /health HTTP/1.1" 200 16

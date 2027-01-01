@@ -1,0 +1,65 @@
+[2027-01-01 07:10:04] gcloud storage cat gs://harvard-mlops-cheese-labeling/cheeses_labeled/1
+{
+    "id": 1,
+    "result": [
+        {
+            "value": {
+                "choices": [
+                    "brie"
+                ]
+            },
+            "id": "RjBiFrbEQW",
+            "from_name": "choice",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+        }
+    ],
+    "created_username": " <course's default login>, 1",
+    "created_ago": "0\u00a0minutes",
+    "completed_by": {
+        "id": 1,
+        "first_name": "",
+        "last_name": "",
+        "email": "<course's default login>"
+    },
+    "task": {
+        "id": 1,
+        "data": {
+            "image": "gs://harvard-mlops-cheese-labeling/cheeses_unlabeled/Image_1.jpg"
+        },
+        "meta": {},
+        "created_at": "2027-01-01T01:28:32.013079Z",
+        "updated_at": "2027-01-01T01:28:32.013222Z",
+        "is_labeled": true,
+        "allow_skip": true,
+        "overlap": 1,
+        "inner_id": 1,
+        "total_annotations": 1,
+        "cancelled_annotations": 0,
+        "total_predictions": 0,
+        "precomputed_agreement": null,
+        "comment_count": 0,
+        "unresolved_comment_count": 0,
+        "last_comment_updated_at": null,
+        "project": 1,
+        "updated_by": null,
+        "file_upload": null,
+        "comment_authors": []
+    },
+    "was_cancelled": false,
+    "ground_truth": false,
+    "created_at": "2027-01-01T01:36:25.166386Z",
+    "updated_at": "2027-01-01T01:36:25.166421Z",
+    "draft_created_at": "2027-01-01T01:36:21.603875Z",
+    "lead_time": 24.366,
+    "import_id": null,
+    "last_action": null,
+    "bulk_created": false,
+    "project": 1,
+    "updated_by": 1,
+    "parent_prediction": null,
+    "parent_annotation": null,
+    "last_created_by": null
+}
+text/plain

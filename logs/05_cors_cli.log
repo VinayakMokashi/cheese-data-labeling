@@ -1,0 +1,43 @@
+[published copy: 529 lines of docker build progress / gcsfuse config left out; local paths masked]
+[2027-01-01 07:02:07] echo 'python cli.py -c; python cli.py -m' | bash runs/docker-shell-CLI.sh
+
+
+
+
+
+
+
+
+
+
+
+
+
+Container is running!!!
+Architecture: x86_64
+Environment ready! Virtual environment activated.
+Python version: Python 3.12.16
+UV version: uv 0.14.0 (x86_64-unknown-linux-gnu)
+Activating virtual environment...
+set_cors_configuration()
+Set CORS policies for bucket harvard-mlops-cheese-labeling is [{'origin': ['*'], 'method': ['GET'], 'responseHeader': ['Content-Type', 'Access-Control-Allow-Origin'], 'maxAgeSeconds': 3600}]
+view_bucket_metadata()
+ID: harvard-mlops-cheese-labeling
+Name: harvard-mlops-cheese-labeling
+Storage Class: STANDARD
+Location: US
+Location Type: multi-region
+Cors: [{'origin': ['*'], 'method': ['GET'], 'responseHeader': ['Content-Type', 'Access-Control-Allow-Origin'], 'maxAgeSeconds': 3600}]
+Default Event Based Hold: None
+Default KMS Key Name: None
+Metageneration: 2
+Public Access Prevention: enforced
+Retention Effective Time: None
+Retention Period: None
+Retention Policy Locked: None
+Requester Pays: False
+Self Link: https://www.googleapis.com/storage/v1/b/harvard-mlops-cheese-labeling
+Time Created: 2027-01-01 00:28:26.204000+00:00
+Versioning Enabled: False
+Labels: {}
+[2027-01-01 07:05:24] done (exit 0)

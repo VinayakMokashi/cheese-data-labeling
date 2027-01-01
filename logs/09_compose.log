@@ -1,0 +1,46 @@
+[2027-01-01 07:16:50] stop + remove the docker-run container (README: stop all containers; data stays in docker-volumes/)
+data-label-studio
+data-label-studio
+0
+[2027-01-01 07:16:57] bash runs/compose_check.sh
+
+
+
+
+
+
+
+
+
+
+
+compose file "<Lec 11>\\runs\\docker-compose.yml" is invalid: open <Lec 11>\runs\docker-compose.yml: The system cannot find the path specified.
+[2027-01-01 07:17:06] after the CLI container exits:
+[2027-01-01 07:17:20] rerun after fixing the -f path: bash runs/compose_check.sh
+
+
+
+
+
+
+
+
+
+
+
+ Container data-label-studio Creating 
+ Container data-label-studio Created 
+ Container data-label-studio Starting 
+ Container data-label-studio Started 
+ Container data-labeling-data-label-cli-run-1154bd0b7ae3 Creating 
+ Container data-labeling-data-label-cli-run-1154bd0b7ae3 Created 
+--- waiting for data-label-studio:8080
+{"status": "UP"}
+Name: harvard-mlops-cheese-labeling
+Location: US
+Cors: [{'origin': ['*'], 'method': ['GET'], 'responseHeader': ['Content-Type', 'Access-Control-Allow-Origin'], 'maxAgeSeconds': 3600}]
+Number of tasks: 21
+Number of labeled tasks: 6
+[2027-01-01 07:18:44] after the CLI container exits:
+data-label-studio	Up About a minute	127.0.0.1:8080->8080/tcp	service=data-label-studio
+{"status": "UP"}

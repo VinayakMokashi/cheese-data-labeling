@@ -1,0 +1,33 @@
+[2027-01-01 07:12:16] bash runs/cli_with_token.sh  (after Organization > API Tokens Settings > Legacy Tokens ON)
+
+
+
+
+
+
+
+
+
+
+
+
+Container is running!!!
+Architecture: x86_64
+Environment ready! Virtual environment activated.
+Python version: Python 3.12.16
+UV version: uv 0.14.0 (x86_64-unknown-linux-gnu)
+Activating virtual environment...
+get_projects
+[<label_studio_sdk._legacy.project.Project object at 0x7771605fd580>]
+1 cheese-labeling 
+<label_studio_sdk._legacy.project.Project object at 0x7771605c46e0>
+get_project_tasks
+<label_studio_sdk._legacy.project.Project object at 0x7d1479fa1d90>
+Number of tasks: 21
+Number of labeled tasks: 6
+Annotations: [{'id': 1, 'result': [{'value': {'choices': ['brie']}, 'id': 'RjBiFrbEQW', 'from_name': 'choice', 'to_name': 'image', 'type': 'choices', 'origin': 'manual'}], 'created_username': ' <course's default login>, 1', 'created_ago': '6\xa0minutes', 'completed_by': 1, 'was_cancelled': False, 'ground_truth': False, 'created_at': '2027-01-01T01:36:25.166386Z', 'updated_at': '2027-01-01T01:36:25.166421Z', 'draft_created_at': '2027-01-01T01:36:21.603875Z', 'lead_time': 24.366, 'import_id': None, 'last_action': None, 'bulk_created': False, 'task': 1, 'project': 1, 'updated_by': 1, 'parent_prediction': None, 'parent_annotation': None, 'last_created_by': None}]
+Annotations: [{'id': 2, 'result': [{'value': {'choices': ['gouda']}, 'id': 'hx7NSjptJ9', 'from_name': 'choice', 'to_name': 'image', 'type': 'choices', 'origin': 'manual'}], 'created_username': ' <course's default login>, 1', 'created_ago': '5\xa0minutes', 'completed_by': 1, 'was_cancelled': False, 'ground_truth': False, 'created_at': '2027-01-01T01:37:06.299475Z', 'updated_at': '2027-01-01T01:37:06.299512Z', 'draft_created_at': '2027-01-01T01:36:56.586719Z', 'lead_time': 28.746, 'import_id': None, 'last_action': None, 'bulk_created': False, 'task': 2, 'project': 1, 'updated_by': 1, 'parent_prediction': None, 'parent_annotation': None, 'last_created_by': None}]
+Annotations: [{'id': 3, 'result': [{'value': {'choices': ['brie']}, 'id': 'wcCp9J5i8i', 'from_name': 'choice', 'to_name': 'image', 'type': 'choices', 'origin': 'manual'}], 'created_username': ' <course's default login>, 1', 'created_ago': '5\xa0minutes', 'completed_by': 1, 'was_cancelled': False, 'ground_truth': False, 'created_at': '2027-01-01T01:37:42.808524Z', 'updated_at': '2027-01-01T01:37:42.808661Z', 'draft_created_at': '2027-01-01T01:37:40.805532Z', 'lead_time': 19.717, 'import_id': None, 'last_action': None, 'bulk_created': False, 'task': 4, 'project': 1, 'updated_by': 1, 'parent_prediction': None, 'parent_annotation': None, 'last_created_by': None}]
+Annotations: [{'id': 6, 'result': [{'value': {'choices': ['brie']}, 'id': 'kceIRX5xkP', 'from_name': 'choice', 'to_name': 'image', 'type': 'choices', 'origin': 'manual'}], 'created_username': ' <course's default login>, 1', 'created_ago': '3\xa0minutes', 'completed_by': 1, 'was_cancelled': False, 'ground_truth': False, 'created_at': '2027-01-01T01:39:44.584536Z', 'updated_at': '2027-01-01T01:39:44.584587Z', 'draft_created_at': '2027-01-01T01:39:42.639885Z', 'lead_time': 21.273, 'import_id': None, 'last_action': None, 'bulk_created': False, 'task': 9, 'project': 1, 'updated_by': 1, 'parent_prediction': None, 'parent_annotation': None, 'last_created_by': None}]
+Annotations: [{'id': 5, 'result': [{'value': {'choices': ['gouda']}, 'id': 'nJT5CZB2aC', 'from_name': 'choice', 'to_name': 'image', 'type': 'choices', 'origin': 'manual'}], 'created_username': ' <course's default login>, 1', 'created_ago': '3\xa0minutes', 'completed_by': 1, 'was_cancelled': False, 'ground_truth': False, 'created_at': '2027-01-01T01:39:07.099433Z', 'updated_at': '2027-01-01T01:39:07.099478Z', 'draft_created_at': '2027-01-01T01:39:05.424818Z', 'lead_time': 22.528, 'import_id': None, 'last_action': None, 'bulk_created': False, 'task': 10, 'project': 1, 'updated_by': 1, 'parent_prediction': None, 'parent_annotation': None, 'last_created_by': None}]
+Annotations: [{'id': 4, 'result': [{'value': {'choices': ['parmigiano']}, 'id': 'SMVhrXcSqf', 'from_name': 'choice', 'to_name': 'image', 'type': 'choices', 'origin': 'manual'}], 'created_username': ' <course's default login>, 1', 'created_ago': '4\xa0minutes', 'completed_by': 1, 'was_cancelled': False, 'ground_truth': False, 'created_at': '2027-01-01T01:38:13.632416Z', 'updated_at': '2027-01-01T01:38:13.632455Z', 'draft_created_at': '2027-01-01T01:38:12.028725Z', 'lead_time': 18.183, 'import_id': None, 'last_action': None, 'bulk_created': False, 'task': 12, 'project': 1, 'updated_by': 1, 'parent_prediction': None, 'parent_annotation': None, 'last_created_by': None}]

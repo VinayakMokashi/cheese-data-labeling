@@ -1,0 +1,39 @@
+[2027-01-01 05:58:18] create bucket gs://harvard-mlops-cheese-labeling (console defaults: multi-region US, Standard, uniform access, public access prevention)
+Creating gs://harvard-mlops-cheese-labeling/...
+[2027-01-01 05:58:31] create folder cheeses_unlabeled/
+[2027-01-01 05:58:32] create folder cheeses_labeled/
+[2027-01-01 05:58:32] upload 21 images to gs://harvard-mlops-cheese-labeling/cheeses_unlabeled/
+Copying file://dataset\cheeses_unlabeled\Image_1.jpg to gs://harvard-mlops-cheese-labeling/cheeses_unlabeled/Image_1.jpg
+Copying file://dataset\cheeses_unlabeled\Image_10.jpg to gs://harvard-mlops-cheese-labeling/cheeses_unlabeled/Image_10.jpg
+  
+Copying file://dataset\cheeses_unlabeled\Image_19.jpg to gs://harvard-mlops-cheese-labeling/cheeses_unlabeled/Image_19.jpg
+Copying file://dataset\cheeses_unlabeled\Image_2.jpg to gs://harvard-mlops-cheese-labeling/cheeses_unlabeled/Image_2.jpg
+Copying file://dataset\cheeses_unlabeled\Image_20.jpg to gs://harvard-mlops-cheese-labeling/cheeses_unlabeled/Image_20.jpg
+Copying file://dataset\cheeses_unlabeled\Image_21.jpg to gs://harvard-mlops-cheese-labeling/cheeses_unlabeled/Image_21.jpg
+Copying file://dataset\cheeses_unlabeled\Image_22.jpg to gs://harvard-mlops-cheese-labeling/cheeses_unlabeled/Image_22.jpg
+Copying file://dataset\cheeses_unlabeled\Image_23.jpg to gs://harvard-mlops-cheese-labeling/cheeses_unlabeled/Image_23.jpg
+Copying file://dataset\cheeses_unlabeled\Image_3.jpg to gs://harvard-mlops-cheese-labeling/cheeses_unlabeled/Image_3.jpg
+Copying file://dataset\cheeses_unlabeled\Image_3.png to gs://harvard-mlops-cheese-labeling/cheeses_unlabeled/Image_3.png
+Copying file://dataset\cheeses_unlabeled\Image_4.jpg to gs://harvard-mlops-cheese-labeling/cheeses_unlabeled/Image_4.jpg
+Copying file://dataset\cheeses_unlabeled\Image_49.jpg to gs://harvard-mlops-cheese-labeling/cheeses_unlabeled/Image_49.jpg
+Copying file://dataset\cheeses_unlabeled\Image_5.jpg to gs://harvard-mlops-cheese-labeling/cheeses_unlabeled/Image_5.jpg
+Copying file://dataset\cheeses_unlabeled\Image_50.jpg to gs://harvard-mlops-cheese-labeling/cheeses_unlabeled/Image_50.jpg
+Copying file://dataset\cheeses_unlabeled\Image_51.jpg to gs://harvard-mlops-cheese-labeling/cheeses_unlabeled/Image_51.jpg
+Copying file://dataset\cheeses_unlabeled\Image_52.jpg to gs://harvard-mlops-cheese-labeling/cheeses_unlabeled/Image_52.jpg
+Copying file://dataset\cheeses_unlabeled\Image_53.jpg to gs://harvard-mlops-cheese-labeling/cheeses_unlabeled/Image_53.jpg
+Copying file://dataset\cheeses_unlabeled\Image_6.jpg to gs://harvard-mlops-cheese-labeling/cheeses_unlabeled/Image_6.jpg
+Copying file://dataset\cheeses_unlabeled\Image_7.jpg to gs://harvard-mlops-cheese-labeling/cheeses_unlabeled/Image_7.jpg
+Copying file://dataset\cheeses_unlabeled\Image_8.jpg to gs://harvard-mlops-cheese-labeling/cheeses_unlabeled/Image_8.jpg
+Copying file://dataset\cheeses_unlabeled\Image_9.jpg to gs://harvard-mlops-cheese-labeling/cheeses_unlabeled/Image_9.jpg
+.........................................................................................................
+
+Average throughput: 1.3MiB/s
+[2027-01-01 05:59:02] verify
+harvard-mlops-cheese-labeling	US	STANDARD	True	enforced
+objects in cheeses_unlabeled/: 23
+gs://harvard-mlops-cheese-labeling/cheeses_labeled/
+gs://harvard-mlops-cheese-labeling/cheeses_unlabeled/
+3767117      gs://harvard-mlops-cheese-labeling
+[2027-01-01 06:00:00] re-check (the log's '23' above counted 21 images + the 2 zero-byte folder objects)
+images in cheeses_unlabeled/: 21
+TOTAL: 23 objects, 3767117 bytes (3.59MiB)
